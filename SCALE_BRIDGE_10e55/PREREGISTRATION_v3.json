@@ -1,0 +1,13 @@
+{
+  "written": "2026-12-25, after v1 failed all 4 gates, before any v3 training",
+  "change_from_v1": "Latent coordinate s is tied to log10 M (decoded mass = s); one free latent w for everything else. MW* decoder is law-structured: y_i = a_i + b_i*s + small learned residual r_i(s,w), a and b learned (true values never given), plus the same law-prior factor. Plain arm: same tied latent, ordinary MLP decoder, no law priors.",
+  "data_query_seeds": "identical to v1: train log10 M in [0,10] and [45,55], 200 each, 0.05 dex noise; held-out [10,45] 2000 points; seeds 7, 19",
+  "gates": {
+    "G1": "mw held-out median error < 0.05 dex for every derived quantity, both seeds",
+    "G2": "mw exponents within 0.01 of truth, both seeds",
+    "G3": "mw EHT shadows (Sgr A*, M87*) within 2 sigma, both seeds",
+    "G4": "mw beats plain on held-out worst median error, both seeds",
+    "G5": "mw held-out worst median error within 2x of the ordinary least-squares baseline (the no-MW referee control)"
+  },
+  "note": "If G5 shows OLS equal or better, the claim 'cannot be done without MW' is not supported, whatever G1-G4 say."
+}

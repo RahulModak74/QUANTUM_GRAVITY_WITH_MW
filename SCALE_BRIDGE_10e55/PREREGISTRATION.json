@@ -1,0 +1,15 @@
+{
+  "written": "2026-12-25, before any training",
+  "question": "Can one MW* manifold (VAE + law priors with learnable constants) hold Planck-scale and galactic-scale black-hole relations across 55 decades of mass, including a 35-decade band it never saw?",
+  "data": "Planck units, log10. 7 features per sample: M, horizon r_s, Hawking T, entropy S, Compton wavelength lambda_C (QM), evaporation time t_ev, foam metric fluctuation dg = l_P/r_s. Closed-form textbook relations + 0.05 dex noise. Train: 200 samples log10 M in [0,10] (Planck end) + 200 in [45,55] (galactic end). Held-out: 2000 samples log10 M in [10,45], never seen.",
+  "arms": "plain = same VAE, no priors; mw = VAE + 6 law priors of power-law form y = a + b*log10 M with a, b LEARNED (true values not given); seeds 7 and 19. Baseline row: ordinary least squares per feature (what a referee will compare against).",
+  "query": "given log10 M only, find the manifold point whose decoded mass matches, read off the other 6 quantities",
+  "real_data_check": "Sgr A* (M 4.297e6 Msun from stellar orbits, D 8.277 kpc; GRAVITY 2022) vs EHT 2022 shadow 51.8 +- 2.3 uas; M87* (M 6.6e9 Msun stellar dynamics, Gebhardt 2011; D 16.8 Mpc) vs EHT 2019 shadow 42 +- 3 uas. Shadow = sqrt(27) r_s / D.",
+  "gates": {
+    "G1": "mw: held-out band median |error| < 0.05 dex for every derived quantity, both seeds",
+    "G2": "mw: learned exponents b within 0.01 of truth (1, -1, 2, -1, 3, -1), both seeds",
+    "G3": "mw: both EHT shadows within 2 sigma, both seeds",
+    "G4": "mw beats plain on held-out median error, both seeds"
+  },
+  "scope": "Mode 1 (relations known in form; constants learned). Shows one manifold spans the scales; is not new physics. Galactic end is classical GR, Planck end semiclassical."
+}

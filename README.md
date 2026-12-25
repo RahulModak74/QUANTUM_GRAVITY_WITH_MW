@@ -105,6 +105,8 @@ Details are in [`Nov-2026_tests/README.md`](Nov-2026_tests/README.md).
 | [`KERR_SPACETIME/`](KERR_SPACETIME/) | Kerr black hole and gravitational waves from an MW manifold (formerly the `mw-framework` repo, Jan 2026); [`v2_nov2026/`](KERR_SPACETIME/v2_nov2026/README.md) removes the 10,804× amplitude calibration; [`v3_spin_family/`](KERR_SPACETIME/v3_spin_family/README.md) covers all spins with one model | **Current** (v2, v3) |
 | `qg_toy_data_generator_v4.py`, `qg_toy_vae_trainer_v4.py` | March 2026 data generator and trainer behind the first paper | Archive |
 | `qg_toy_data_generator.py`, `qg_toy_vae_trainer.py`, `qg_toy_visualizer.py` | Earlier versions and visualiser | Archive |
+| [`POST_MW_SOLVER_MATH_INSTEAD_OF_CAPITAL.md`](POST_MW_SOLVER_MATH_INSTEAD_OF_CAPITAL.md) | Short write-up: one manifold for GR + QM, mathematics instead of capital | **Current** |
+| [`SCALE_BRIDGE_10e55/`](SCALE_BRIDGE_10e55/RESULTS.md) | Pre-registered Planck-to-galactic test (v1, v3): EHT shadows match; full 10^55 span open, gates in RESULTS.md | Frontier |
 | `qg_manifold_visualization_v5.py`, `.jpg`, `.json` | 12-panel figure on the corrected v5 model (replaces the March figure) | **Current** |
 | `qg_manifold_visualization_clean.png` | March 2026 figure, plotted from raw v4 data with off-by-one columns; superseded by the v5 figure | Archive |
 | `create_mercury_orbital_data.py` | Mercury orbital data generator | Archive |
