@@ -8,6 +8,12 @@
 
 *\*MW = Modak–Walawalkar framework (Rahul Modak and Dr Rahul Walawalkar).*
 
+## One manifold for GR + QM
+
+![MW* quantum gravity manifold, 12 panels](qg_manifold_visualization_v5.jpg)
+
+Twelve checks on one learned manifold, all measured on decoded held-out states of the corrected v5 model: Einstein trace 1.3 %, horizon r_s = 2GM exact, Bekenstein–Hawking entropy 2.3 %, Hawking slope −0.93 (R² 0.83 with MW\* priors vs 0.42 without), wormhole topology recovered 99.9 %, and the shuffle control (Einstein 1.3 % → 59.6 %) shows the manifold carries the joint. Rebuild: `python3 qg_manifold_visualization_v5.py` (numbers in `qg_manifold_visualization_v5.json`).
+
 🤖 **Using an AI agent?** Point it at **[AGENT.md](AGENT.md)** and give it your problem. An agent can run the workflow end to end for an acceptable solution; human tweaking makes it much sharper.
 
 **One physics-prior Bayesian manifold that holds general relativity and quantum mechanics together**, built with the Modak–Walawalkar (MW) framework.
@@ -99,7 +105,8 @@ Details are in [`Nov-2026_tests/README.md`](Nov-2026_tests/README.md).
 | [`KERR_SPACETIME/`](KERR_SPACETIME/) | Kerr black hole and gravitational waves from an MW manifold (formerly the `mw-framework` repo, Jan 2026); [`v2_nov2026/`](KERR_SPACETIME/v2_nov2026/README.md) removes the 10,804× amplitude calibration; [`v3_spin_family/`](KERR_SPACETIME/v3_spin_family/README.md) covers all spins with one model | **Current** (v2, v3) |
 | `qg_toy_data_generator_v4.py`, `qg_toy_vae_trainer_v4.py` | March 2026 data generator and trainer behind the first paper | Archive |
 | `qg_toy_data_generator.py`, `qg_toy_vae_trainer.py`, `qg_toy_visualizer.py` | Earlier versions and visualiser | Archive |
-| `qg_manifold_visualization_clean.png` | March 2026 figure | Archive |
+| `qg_manifold_visualization_v5.py`, `.jpg`, `.json` | 12-panel figure on the corrected v5 model (replaces the March figure) | **Current** |
+| `qg_manifold_visualization_clean.png` | March 2026 figure, plotted from raw v4 data with off-by-one columns; superseded by the v5 figure | Archive |
 | `create_mercury_orbital_data.py` | Mercury orbital data generator | Archive |
 | [`ARCHIVES/OLD_THEORY_ATTEMPT/`](ARCHIVES/OLD_THEORY_ATTEMPT/) | Formerly `THEORY/`. March 2026 paper (`mw_quantum_gravity.pdf`), manifold and PDE extraction tools, theory notes (v2 of the three PDFs and corrected extraction: `Nov-2026_tests/EXPLORATORY_PHYSICS/`) | Archive |
 | [`ARCHIVES/PDF_PAPERS_THEORY/`](ARCHIVES/PDF_PAPERS_THEORY/) | MW theory documents: field equations, QM as geometry, formal theory, differential-geometry primer | Theory |
