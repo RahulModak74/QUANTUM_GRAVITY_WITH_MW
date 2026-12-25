@@ -106,6 +106,7 @@ Details are in [`Nov-2026_tests/README.md`](Nov-2026_tests/README.md).
 | `qg_toy_data_generator_v4.py`, `qg_toy_vae_trainer_v4.py` | March 2026 data generator and trainer behind the first paper | Archive |
 | `qg_toy_data_generator.py`, `qg_toy_vae_trainer.py`, `qg_toy_visualizer.py` | Earlier versions and visualiser | Archive |
 | [`POST_MW_SOLVER_MATH_INSTEAD_OF_CAPITAL.md`](POST_MW_SOLVER_MATH_INSTEAD_OF_CAPITAL.md) | Short write-up: one manifold for GR + QM, mathematics instead of capital | **Current** |
+| [`POST_COMSOL_ANSYS_VS_MW_BATTERY.md`](POST_COMSOL_ANSYS_VS_MW_BATTERY.md) | COMSOL & Ansys vs MW\*: search instead of solve, battery example | **Current** |
 | [`SCALE_BRIDGE_10e55/`](SCALE_BRIDGE_10e55/RESULTS.md) | Pre-registered Planck-to-galactic test (v1, v3): EHT shadows match; full 10^55 span open, gates in RESULTS.md | Frontier |
 | `qg_manifold_visualization_v5.py`, `.jpg`, `.json` | 12-panel figure on the corrected v5 model (replaces the March figure) | **Current** |
 | `qg_manifold_visualization_clean.png` | March 2026 figure, plotted from raw v4 data with off-by-one columns; superseded by the v5 figure | Archive |
