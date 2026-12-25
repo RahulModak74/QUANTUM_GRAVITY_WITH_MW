@@ -1,0 +1,14 @@
+{
+  "written": "2026-12-25, before any fitting of the MW* model",
+  "question": "Can MW* learn law constants from nuclei, planets, stars and black holes (67 decades of mass) and predict the radii of a class it never saw - white dwarfs and neutron stars, which shrink as they get heavier?",
+  "data": "25 real objects, published masses and radii (quick_check.py). Held out: 40 Eri B, Procyon B, Sirius B (white dwarfs), PSR J0030+0451, PSR J0740+6620 (NICER neutron stars).",
+  "inputs_per_object": "mass, what holds it up (nuclear / cold matter / heat / horizon), electrons per unit mass mu_e, mass of the pressure-giving fermion (electron or neutron)",
+  "mw_model": "Bayesian (Pyro NUTS) law model. One general cold-matter law for planets, white dwarfs and neutron stars: R = A M^(1/3) / (1 + s (M/Mc)^(2/3)), s = mu_e^(5/3) m_f/m_e. A and Mc LEARNED from planets only; priors from dimensional analysis (A ~ atomic density, Mc ~ alpha^(3/2) M_P^3/m_p^2), each 1 dex wide. Nuclei R = r0 A^(1/3), stars R = k M^b, black holes R = q 2GM/c^2, all constants learned.",
+  "baselines": ["straight line in log space (data only)", "cubic in log space (data only)", "textbook: Chandrasekhar non-relativistic degenerate-sphere formula, no fitting"],
+  "gates": {
+    "G1": "MW* median held-out error < 0.15 dex and every held-out object < 0.3 dex",
+    "G2": "MW* beats both data-only baselines on median held-out error",
+    "G3": "MW* median held-out error <= textbook formula's (the beyond-doubt gate)",
+    "G4": "true radius inside the MW* 90% interval for at least 4 of 5"
+  }
+}

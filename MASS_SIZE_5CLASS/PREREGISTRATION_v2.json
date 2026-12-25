@@ -1,0 +1,11 @@
+{
+  "written": "2026-12-25, after v1 (2 of 4 gates), before any v2 fit",
+  "change_from_v1": "Turnover mass Mc is FIXED from theory, Mc = alpha^(3/2) M_P^3 / m_p^2 (log10 = 27.361 kg), not learned. v1 learned it mostly from Jupiter (hot hydrogen, not cold matter) and landed 1.55 dex high. Everything else identical: same 25 objects, same held-out 5, A and all other constants learned exactly as in v1, same baselines.",
+  "gates": {
+    "G1": "MW* median held-out error < 0.15 dex and every held-out object < 0.3 dex",
+    "G2": "MW* beats both data-only baselines on median held-out error",
+    "G3": "MW* median held-out error <= textbook formula's (the beyond-doubt gate)",
+    "G4": "true radius inside the MW* 90% interval for at least 4 of 5"
+  },
+  "reporting": "All gates reported pass or fail as they fall. v1 results stay published alongside."
+}
